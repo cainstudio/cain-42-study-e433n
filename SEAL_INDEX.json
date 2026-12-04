@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e433n-cost-frontier-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e433n-cost-frontier-2026-11-27/",
+   "decision_id": "fd_ac525224b69b4ddbbd44b814",
+   "ip_flagged": 0,
+   "merkle_root": "fb09052ed40debfbcda4500b07d6f81db2a90db8e6a4cba87b316faa0a40a2b8",
+   "seal_label": "OMEGA-000000610",
+   "seal_number": 610,
+   "sealed_at": "2026-11-27T18:30:56Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e433n_offline.py: exit 0 \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  }
+ }
+}
